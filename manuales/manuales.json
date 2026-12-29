@@ -1,0 +1,178 @@
+{
+ "clavex": {
+  "version": "1.0.7",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "contactossenior": {
+  "version": "1.0.3",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "fichax": {
+  "version": "1.1.5",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "gastospersonales": {
+  "version": "1.0.9",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "kidsabc": {
+  "version": "1.0.15",
+  "idiomas": [
+   "es",
+   "va",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "kidsmultiplica": {
+  "version": "1.0.4",
+  "idiomas": [
+   "es"
+  ]
+ },
+ "mascotax": {
+  "version": "1.0.2",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "menteenforma": {
+  "version": "1.0.7",
+  "idiomas": [
+   "es",
+   "va",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "midiario": {
+  "version": "1.0.10",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "motorx": {
+  "version": "1.0.2",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "multicalculadora": {
+  "version": "1.0.9",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "obracalc": {
+  "version": "1.0.3",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "tareax": {
+  "version": "1.0.7",
+  "idiomas": [
+   "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ }
+}

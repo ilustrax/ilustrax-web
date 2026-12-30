@@ -56,7 +56,7 @@
   ]
  },
  "kidsabc": {
-  "version": "1.0.18",
+  "version": "1.0.19",
   "idiomas": [
    "es",
    "va",
@@ -80,21 +80,6 @@
   "version": "1.0.2",
   "idiomas": [
    "es",
-   "ca",
-   "gl",
-   "eu",
-   "en",
-   "fr",
-   "pt",
-   "it",
-   "de"
-  ]
- },
- "menteenforma": {
-  "version": "1.0.7",
-  "idiomas": [
-   "es",
-   "va",
    "ca",
    "gl",
    "eu",
@@ -151,6 +136,21 @@
   "version": "1.0.3",
   "idiomas": [
    "es",
+   "ca",
+   "gl",
+   "eu",
+   "en",
+   "fr",
+   "pt",
+   "it",
+   "de"
+  ]
+ },
+ "recuerdax": {
+  "version": "1.0.9",
+  "idiomas": [
+   "es",
+   "va",
    "ca",
    "gl",
    "eu",

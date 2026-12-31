@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact · ilustraX</title>
-<meta name="description" content="Contactez ILUSTRAX : questions sur les applis, problèmes, licences PRO et suggestions.">
+<meta name="description" content="Contactez ILUSTRAX : questions sur les applis, problèmes, achats et suggestions.">
 <link rel="canonical" href="https://www.ilustrax.com/fr/contacto.html">
 <link rel="alternate" hreflang="es" href="https://www.ilustrax.com/contacto.html">
 <link rel="alternate" hreflang="ca-valencia" href="https://www.ilustrax.com/va/contacto.html">
@@ -18,65 +18,65 @@
 <link rel="alternate" hreflang="de" href="https://www.ilustrax.com/de/contacto.html">
 <link rel="alternate" hreflang="x-default" href="https://www.ilustrax.com/contacto.html">
 <link rel="icon" href="../img/apps/motorx.png">
-<link rel="stylesheet" href="../css/estilo.css">
+<link rel="stylesheet" href="../css/estilo.css?v=eec5c1d0">
 </head>
 <body>
 
 <header class="cab">
   <div class="cont">
-    <a class="logo" href="index.html"><img src="../img/ilustrax.png" alt="ilustraX"></a>
+    <a class="logo" href="index.html"><img src="../img/logo-claro.png" alt="ilustraX"></a>
+    <nav class="menu"><a href="index.html">Accueil</a><a href="apps.html">Applications</a><a href="manuales.html">Manuels</a><a href="ayuda.html">Aide</a><a href="contacto.html" class="on" aria-current="page">Contact</a></nav>
     <div class="cab-der">
-      <nav class="menu">
-        <a href="apps.html">Applis</a>
-        <a href="manuales.html">Manuels</a>
-        <a href="contacto.html">Contact</a>
-      </nav>
       <details class="selector-idioma">
-        <summary title="Langue"><img class="bandera" src="../img/banderas/fr.svg" alt=""><span>FR</span></summary>
+        <summary title="Langue"><img class="bandera" src="../img/banderas/fr.svg" alt=""><span>FR</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
         <div class="lista-idiomas"><a href="../contacto.html" lang="es"><img class="bandera" src="../img/banderas/es.svg" alt="">Español</a><a href="../va/contacto.html" lang="ca-valencia"><img class="bandera" src="../img/banderas/va.svg" alt="">Valencià</a><a href="../ca/contacto.html" lang="ca"><img class="bandera" src="../img/banderas/ca.svg" alt="">Català</a><a href="../gl/contacto.html" lang="gl"><img class="bandera" src="../img/banderas/gl.svg" alt="">Galego</a><a href="../eu/contacto.html" lang="eu"><img class="bandera" src="../img/banderas/eu.svg" alt="">Euskara</a><a href="../en/contacto.html" lang="en"><img class="bandera" src="../img/banderas/en.svg" alt="">English</a><a href="../fr/contacto.html" class="on" lang="fr"><img class="bandera" src="../img/banderas/fr.svg" alt="">Français</a><a href="../pt/contacto.html" lang="pt"><img class="bandera" src="../img/banderas/pt.svg" alt="">Português</a><a href="../it/contacto.html" lang="it"><img class="bandera" src="../img/banderas/it.svg" alt="">Italiano</a><a href="../de/contacto.html" lang="de"><img class="bandera" src="../img/banderas/de.svg" alt="">Deutsch</a></div>
       </details>
+      <details class="menu-movil"><summary aria-label="Menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary><nav><a href="index.html">Accueil</a><a href="apps.html">Applications</a><a href="manuales.html">Manuels</a><a href="ayuda.html">Aide</a><a href="contacto.html" class="on" aria-current="page">Contact</a></nav></details>
     </div>
   </div>
 </header>
 
 <section class="pag-cab">
+  <span class="onda" aria-hidden="true"></span>
   <div class="cont">
-    <div class="migas"><a href="index.html">Accueil</a> › Contact</div>
-    <h1>Contact</h1>
+    <h1>Contact <span class="v"></span></h1>
     <p>Une question sur une appli, un problème ou une suggestion ? Écrivez-nous et nous vous répondrons dès que possible.</p>
   </div>
 </section>
-
-<section class="bloque" style="padding-top:36px">
+<section class="bloque pegado" >
   <div class="cont contacto">
     <form class="form" id="form-contacto">
+      <fieldset class="tipo"><legend>Comment pouvons-nous vous aider ?</legend>
+        <label><input type="radio" name="tipo" value="Assistance technique" checked><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 14v-2a8 8 0 0116 0v2M4 14h3v6H5.500A1.500 1.500 0 014 18.500zM20 14h-3v6h1.500a1.500 1.500 0 001.500-1.500z"/></svg><b>Assistance technique</b>Un problème, un achat ou une sauvegarde.</span></label>
+        <label><input type="radio" name="tipo" value="Question générale"><span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.500" y="5" width="19" height="14" rx="2.500"/><path d="M3.500 7l8.500 6.500L20.500 7"/></svg><b>Question générale</b>Questions avant de commencer, idées et suggestions.</span></label>
+      </fieldset>
       <div class="dos">
         <div class="campo"><label for="nombre">Nom</label><input id="nombre" required autocomplete="name"></div>
         <div class="campo"><label for="email">Votre e-mail</label><input id="email" type="email" required autocomplete="email"></div>
       </div>
       <div class="dos">
         <div class="campo"><label for="app">Appli</label><select id="app"><option>Général</option><option>ClaveX</option><option>Contactos Senior</option><option>FichaX</option><option>Gastos Personales</option><option>Kids ABC</option><option>Kids Multiplica</option><option>MascotaX</option><option>Mi Diario</option><option>MotorX</option><option>Multi-Calculadora</option><option>ObraCalc</option><option>RecuerdaX</option><option>TareaX</option></select></div>
-        <div class="campo"><label for="motivo">Objet</label><select id="motivo"><option>Question</option><option>Problème avec l&#x27;appli</option><option>Achat ou licence PRO</option><option>Sauvegardes</option><option>Suggestion</option><option>Autre</option></select></div>
+        <div class="campo"><label for="motivo">Objet</label><select id="motivo"><option data-tipo="c">Question</option><option data-tipo="s">Problème avec l&#x27;appli</option><option data-tipo="s">Achat ou version PRO</option><option data-tipo="s">Sauvegardes</option><option data-tipo="c">Suggestion</option><option data-tipo="x">Autre</option></select></div>
       </div>
       <div class="campo"><label for="mensaje">Message</label><textarea id="mensaje" required placeholder="Dites-nous ce dont vous avez besoin. S&#x27;il s&#x27;agit d&#x27;un problème, indiquez le modèle de téléphone et la version de l&#x27;appli (dans Paramètres › À propos)."></textarea></div>
       <div class="campo"><label class="casilla"><input type="checkbox" required> <span>J&#x27;ai lu et j&#x27;accepte la <a href="legal/privacidad.html">politique de confidentialité</a>.</span></label></div>
-      <button class="btn btn-grad" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>Envoyer le message</button>
-      <p class="nota">En appuyant sur « Envoyer le message », votre messagerie s&#x27;ouvrira avec le message prêt à être envoyé à info@ilustrax.com. Ce site n&#x27;enregistre aucune donnée.</p>
+      <div class="abre"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.500" y="5" width="19" height="14" rx="2.500"/><path d="M3.500 7l8.500 6.500L20.500 7"/></svg><span><b>Votre messagerie va s&#x27;ouvrir</b>Le bouton ouvre votre messagerie avec le message déjà rédigé. Il ne vous reste qu&#x27;à l&#x27;envoyer. Ce site n&#x27;enregistre rien.</span></div>
+      <button class="btn btn-pri" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>Préparer l&#x27;e-mail</button>
     </form>
 
     <div>
       <div class="caja">
-        <h3>✉️ E-mail</h3>
+        <h3>E-mail</h3>
         <p>Vous pouvez aussi nous écrire directement :</p>
         <p><a href="mailto:info@ilustrax.com"><b>info@ilustrax.com</b></a></p>
       </div>
       <div class="caja">
-        <h3>📘 Avant d&#x27;écrire</h3>
+        <h3>Avant d&#x27;écrire</h3>
         <p>Beaucoup de questions trouvent leur réponse dans le manuel d&#x27;utilisation en PDF de chaque appli.</p>
         <p><a href="manuales.html"><b>Voir les manuels →</b></a></p>
       </div>
       <div class="caja">
-        <h3>📣 Suivez-nous</h3>
+        <h3>Suivez-nous</h3>
         <ul class="lista-redes"><li><a href="https://www.instagram.com/ilustrax.studio/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><defs><linearGradient id="gig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset=".35" stop-color="#fa7e1e"/><stop offset=".6" stop-color="#d62976"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect width="24" height="24" rx="6" fill="url(#gig)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="16.4" cy="7.6" r="1.1" fill="#fff"/></svg><span><b>Instagram</b>ilustrax.studio</span></a></li><li><a href="https://www.facebook.com/ilustrax.studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path fill="#fff" d="M13.4 24v-8.6h2.9l.4-3.4h-3.3V9.9c0-1 .3-1.6 1.7-1.6h1.8V5.2c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.6-4.3 4.4V12H7v3.4h3v8.6z"/></svg><span><b>Facebook</b>ilustrax.studio</span></a></li><li><a href="https://www.youtube.com/@ilustrax.studio" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect y="4" width="24" height="16" rx="5" fill="#ff0000"/><path fill="#fff" d="M9.6 8.4v7.2l6.2-3.6z"/></svg><span><b>YouTube</b>ilustrax.studio</span></a></li><li><a href="https://www.pinterest.com/ilustraxStudio/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#e60023"/><path fill="#fff" d="M12.3 4.5c-4.3 0-6.5 3.1-6.5 5.7 0 1.6.6 3 1.9 3.5.2.1.4 0 .5-.2l.2-.8c.1-.2 0-.3-.1-.5-.4-.5-.6-1.1-.6-1.9 0-2.5 1.8-4.6 4.8-4.6 2.6 0 4 1.6 4 3.7 0 2.8-1.2 5.1-3 5.1-1 0-1.8-.8-1.5-1.9.3-1.2.9-2.6.9-3.5 0-.8-.4-1.5-1.4-1.5-1.1 0-2 1.1-2 2.7 0 1 .3 1.6.3 1.6l-1.4 5.8c-.3 1.3-.1 3 0 3.6h.4c.4-.6 1.4-2 1.8-3.4l.6-2.4c.3.6 1.2 1.1 2.2 1.1 2.9 0 4.8-2.6 4.8-6.1 0-2.6-2.3-5.1-5.7-5.1z"/></svg><span><b>Pinterest</b>ilustraxStudio</span></a></li></ul>
       </div>
     </div>
@@ -88,23 +88,37 @@ document.getElementById('form-contacto').addEventListener('submit', function (ev
   ev.preventDefault();
   var t = {"n": "Nom", "e": "E-mail", "a": "Appli"};
   var v = function (id) { return document.getElementById(id).value.trim(); };
-  var asunto = '[' + v('app') + '] ' + v('motivo');
+  var asunto = '[' + document.querySelector('[name=tipo]:checked').value + '] ' + v('app') + ' · ' + v('motivo');
   var cuerpo = v('mensaje') + '\n\n—\n' + t.n + ': ' + v('nombre') + '\n' + t.e + ': ' + v('email') + '\n' + t.a + ': ' + v('app');
   location.href = 'mailto:info@ilustrax.com?subject=' + encodeURIComponent(asunto) + '&body=' + encodeURIComponent(cuerpo);
 });
+
+(function () {
+  var sel = document.getElementById('motivo'), ops = [].slice.call(sel.options), radios = document.querySelectorAll('[name=tipo]');
+  function poner() {
+    var t = radios[0].checked ? 's' : 'c';
+    sel.textContent = '';
+    ops.forEach(function (o) { if (o.dataset.tipo === t || o.dataset.tipo === 'x') sel.appendChild(o); });
+    sel.selectedIndex = 0;
+  }
+  radios.forEach(function (r) { r.addEventListener('change', poner); });
+  poner();
+})();
 </script>
 
 <footer class="pie-web">
   <div class="cont">
     <div>
-      <img src="../img/ilustrax.png" alt="ilustraX">
+      <img src="../img/logo-oscuro.png" alt="ilustraX">
       <p>Des applis Android simples, sans publicité, avec vos données sous votre contrôle.</p>
     </div>
     <div>
       <h4>ilustraX</h4>
-      <a href="apps.html">Applis</a>
+      <a href="apps.html">Applications</a>
       <a href="manuales.html">Manuels</a>
+      <a href="ayuda.html">Aide</a>
       <a href="contacto.html">Contact</a>
+      <a href="index.html#sobre">À propos d&#x27;<span>ilustraX</span></a>
     </div>
     <div>
       <h4>Informations légales</h4>
@@ -120,6 +134,6 @@ document.getElementById('form-contacto').addEventListener('submit', function (ev
   </div>
 </footer>
 
-<script src="../js/web.js"></script>
+<script src="../js/web.js?v=eec5c1d0"></script>
 </body>
 </html>

@@ -18,127 +18,121 @@
 <link rel="alternate" hreflang="de" href="https://www.ilustrax.com/de/apps.html">
 <link rel="alternate" hreflang="x-default" href="https://www.ilustrax.com/apps.html">
 <link rel="icon" href="../img/apps/motorx.png">
-<link rel="stylesheet" href="../css/estilo.css">
+<link rel="stylesheet" href="../css/estilo.css?v=eec5c1d0">
 </head>
 <body>
 
 <header class="cab">
   <div class="cont">
-    <a class="logo" href="index.html"><img src="../img/ilustrax.png" alt="ilustraX"></a>
+    <a class="logo" href="index.html"><img src="../img/logo-claro.png" alt="ilustraX"></a>
+    <nav class="menu"><a href="index.html">Início</a><a href="apps.html" class="on" aria-current="page">Aplicações</a><a href="manuales.html">Manuais</a><a href="ayuda.html">Ajuda</a><a href="contacto.html">Contacto</a></nav>
     <div class="cab-der">
-      <nav class="menu">
-        <a href="apps.html">Apps</a>
-        <a href="manuales.html">Manuais</a>
-        <a href="contacto.html">Contacto</a>
-      </nav>
       <details class="selector-idioma">
-        <summary title="Idioma"><img class="bandera" src="../img/banderas/pt.svg" alt=""><span>PT</span></summary>
+        <summary title="Idioma"><img class="bandera" src="../img/banderas/pt.svg" alt=""><span>PT</span><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></summary>
         <div class="lista-idiomas"><a href="../apps.html" lang="es"><img class="bandera" src="../img/banderas/es.svg" alt="">Español</a><a href="../va/apps.html" lang="ca-valencia"><img class="bandera" src="../img/banderas/va.svg" alt="">Valencià</a><a href="../ca/apps.html" lang="ca"><img class="bandera" src="../img/banderas/ca.svg" alt="">Català</a><a href="../gl/apps.html" lang="gl"><img class="bandera" src="../img/banderas/gl.svg" alt="">Galego</a><a href="../eu/apps.html" lang="eu"><img class="bandera" src="../img/banderas/eu.svg" alt="">Euskara</a><a href="../en/apps.html" lang="en"><img class="bandera" src="../img/banderas/en.svg" alt="">English</a><a href="../fr/apps.html" lang="fr"><img class="bandera" src="../img/banderas/fr.svg" alt="">Français</a><a href="../pt/apps.html" class="on" lang="pt"><img class="bandera" src="../img/banderas/pt.svg" alt="">Português</a><a href="../it/apps.html" lang="it"><img class="bandera" src="../img/banderas/it.svg" alt="">Italiano</a><a href="../de/apps.html" lang="de"><img class="bandera" src="../img/banderas/de.svg" alt="">Deutsch</a></div>
       </details>
+      <details class="menu-movil"><summary aria-label="Menu"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></summary><nav><a href="index.html">Início</a><a href="apps.html" class="on" aria-current="page">Aplicações</a><a href="manuales.html">Manuais</a><a href="ayuda.html">Ajuda</a><a href="contacto.html">Contacto</a></nav></details>
     </div>
   </div>
 </header>
 
 <section class="pag-cab">
+  <span class="onda" aria-hidden="true"></span>
   <div class="cont">
-    <div class="migas"><a href="index.html">Início</a> › Apps</div>
-    <h1>As nossas <span class="grad">apps</span></h1>
-    <p>Escolha um tema para ver apenas as apps que lhe interessam. Algumas estão em vários.</p>
+    <h1>Encontre a sua <span class="v">aplicação</span></h1>
+    <p>Escolha por tema ou procure por nome.</p>
+    <label class="buscar"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7"/><path d="M16 16l5 5"/></svg><input type="search" id="buscar" placeholder="Procurar aplicação…" aria-label="Procurar aplicação…" autocomplete="off"></label>
   </div>
 </section>
 
-<section class="bloque" style="padding-top:28px">
+<section class="bloque pegado">
   <div class="cont">
-    <div class="filtros" id="filtros" role="group" aria-label="Temas">
-      <button type="button" data-tema="todas" aria-pressed="true"><span class="ico">📱</span>Todas<small>13</small></button>
-      <button type="button" data-tema="hogar" aria-pressed="false"><span class="ico">🏠</span>Casa<small>6</small></button>
-      <button type="button" data-tema="negocios" aria-pressed="false"><span class="ico">💼</span>Negócios<small>6</small></button>
-      <button type="button" data-tema="personal" aria-pressed="false"><span class="ico">👤</span>Pessoal<small>8</small></button>
-      <button type="button" data-tema="finanzas" aria-pressed="false"><span class="ico">💰</span>Finanças<small>1</small></button>
-      <button type="button" data-tema="infantiles" aria-pressed="false"><span class="ico">🧸</span>Infantis<small>2</small></button>
-      <button type="button" data-tema="mayores" aria-pressed="false"><span class="ico">👵</span>Seniores<small>2</small></button>
+    <div class="filtros" id="filtros" role="group" aria-label="Temas"><button type="button" data-tema="todas" aria-pressed="true"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Todas</button><button type="button" data-tema="hogar" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M5 9.5V21h5v-6h4v6h5V9.5"/></svg>Casa</button><button type="button" data-tema="negocios" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8.5 7V5a2 2 0 012-2h3a2 2 0 012 2v2M3 12.5h18M12 11v3"/></svg>Negócios</button><button type="button" data-tema="personal" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7.5" r="4.5"/><path d="M3.5 21c.6-4.6 4-7 8.500-7s7.900 2.400 8.500 7"/></svg>Pessoal</button><button type="button" data-tema="finanzas" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.500" rx="8" ry="3"/><path d="M4 5.500v6.500c0 1.700 3.600 3 8 3s8-1.300 8-3V5.500M4 12v6.500c0 1.700 3.600 3 8 3s8-1.300 8-3V12"/></svg>Finanças</button><button type="button" data-tema="infantiles" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12.500" r="8.500"/><path d="M12 4c-1-2 1.500-3 2.500-1.500M8.500 15c1 1.500 2.200 2 3.500 2s2.500-.5 3.500-2M9 10.500v.6M15 10.500v.6"/></svg>Infantil</button><button type="button" data-tema="mayores" aria-pressed="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="13" r="4"/><circle cx="17" cy="13" r="4"/><path d="M11 12.500c.6-.6 1.400-.6 2 0M3 12l1.500-5M21 12l-1.500-5"/></svg>Seniores</button></div>
+    <p class="cuenta" id="cuenta" aria-live="polite" data-una="aplicação" data-varias="aplicações">13 aplicações</p>
+    <div class="fichas" id="lista">
+      <article class="ficha" data-temas="hogar negocios personal" data-nombre="ClaveX">
+        <div class="ficha-c"><img src="../img/apps/clavex.png" alt=""><div><div class="chips"><span class="chip c-hogar">Casa</span><span class="chip c-negocios">Negócios</span><span class="chip c-personal">Pessoal</span></div><h3><a href="apps/clavex.html">ClaveX</a></h3><p>Gestor cifrado de palavras-passe e documentos importantes.</p></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/clavex.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#clavex"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="personal mayores" data-nombre="Contactos Senior">
+        <div class="ficha-c"><img src="../img/apps/contactossenior.png" alt=""><div><div class="chips"><span class="chip c-personal">Pessoal</span><span class="chip c-mayores">Seniores</span></div><h3><a href="apps/contactossenior.html">Contactos Senior</a></h3><p>Agenda e telefone fáceis para seniores: fotos grandes, voz e botão de emergência.</p><span class="voz"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.500" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3.500M8.500 21.500h7"/></svg>Ditado por voz</span></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/contactossenior.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#contactossenior"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="negocios personal" data-nombre="FichaX">
+        <div class="ficha-c"><img src="../img/apps/fichax.png" alt=""><div><div class="chips"><span class="chip c-negocios">Negócios</span><span class="chip c-personal">Pessoal</span></div><h3><a href="apps/fichax.html">FichaX</a></h3><p>Registo de entrada e saída com localização.</p></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/fichax.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#fichax"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="hogar personal finanzas" data-nombre="Gastos Personales">
+        <div class="ficha-c"><img src="../img/apps/gastospersonales.png" alt=""><div><div class="chips"><span class="chip c-hogar">Casa</span><span class="chip c-personal">Pessoal</span><span class="chip c-finanzas">Finanças</span></div><h3><a href="apps/gastospersonales.html">Gastos Personales</a></h3><p>Controle as suas despesas, organize a sua economia e planeie o seu futuro.</p><span class="voz"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.500" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3.500M8.500 21.500h7"/></svg>Ditado por voz</span></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/gastospersonales.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#gastospersonales"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="infantiles" data-nombre="Kids ABC">
+        <div class="ficha-c"><img src="../img/apps/kidsabc.png" alt=""><div><div class="chips"><span class="chip c-infantiles">Infantil</span></div><h3><a href="apps/kidsabc.html">Kids ABC</a></h3><p>Letras, sons e traçado com o dedo para crianças dos 3 aos 8 anos.</p></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/kidsabc.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#kidsabc"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="infantiles" data-nombre="Kids Multiplica">
+        <div class="ficha-c"><img src="../img/apps/kidsmultiplica.png" alt=""><div><div class="chips"><span class="chip c-infantiles">Infantil</span></div><h3><a href="apps/kidsmultiplica.html">Kids Multiplica</a></h3><p>As tabuadas com desenhos, jogos e revisão, a partir dos 6 anos.</p></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/kidsmultiplica.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#kidsmultiplica"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="hogar" data-nombre="MascotaX">
+        <div class="ficha-c"><img src="../img/apps/mascotax.png" alt=""><div><div class="chips"><span class="chip c-hogar">Casa</span></div><h3><a href="apps/mascotax.html">MascotaX</a></h3><p>Vacinas, veterinário, alimentação e avisos de saúde dos seus animais.</p><span class="voz"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.500" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3.500M8.500 21.500h7"/></svg>Ditado por voz</span></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/mascotax.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#mascotax"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="personal" data-nombre="Mi Diario">
+        <div class="ficha-c"><img src="../img/apps/midiario.png" alt=""><div><div class="chips"><span class="chip c-personal">Pessoal</span></div><h3><a href="apps/midiario.html">Mi Diario</a></h3><p>O seu diário pessoal e privado: fotos, estado de espírito, ditado por voz e livro em PDF.</p><span class="voz"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.500" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3.500M8.500 21.500h7"/></svg>Ditado por voz</span></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/midiario.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#midiario"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="hogar negocios" data-nombre="MotorX">
+        <div class="ficha-c"><img src="../img/apps/motorx.png" alt=""><div><div class="chips"><span class="chip c-hogar">Casa</span><span class="chip c-negocios">Negócios</span></div><h3><a href="apps/motorx.html">MotorX</a></h3><p>Inspeção, seguro, manutenção, consumo e despesas de todos os seus veículos.</p><span class="voz"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.500" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3.500M8.500 21.500h7"/></svg>Ditado por voz</span></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/motorx.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#motorx"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="hogar negocios personal" data-nombre="Multi-Calculadora">
+        <div class="ficha-c"><img src="../img/apps/multicalculadora.png" alt=""><div><div class="chips"><span class="chip c-hogar">Casa</span><span class="chip c-negocios">Negócios</span><span class="chip c-personal">Pessoal</span></div><h3><a href="apps/multicalculadora.html">Multi-Calculadora</a></h3><p>Cálculos para o seu dia a dia e muito mais.</p></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/multicalculadora.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#multicalculadora"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="hogar negocios" data-nombre="ObraCalc">
+        <div class="ficha-c"><img src="../img/apps/obracalc.png" alt=""><div><div class="chips"><span class="chip c-hogar">Casa</span><span class="chip c-negocios">Negócios</span></div><h3><a href="apps/obracalc.html">ObraCalc</a></h3><p>Calcule os seus materiais de construção. Planeie a sua obra.</p><span class="voz"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2.500" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3.500M8.500 21.500h7"/></svg>Ditado por voz</span></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/obracalc.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#obracalc"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="personal mayores" data-nombre="RecuerdaX">
+        <div class="ficha-c"><img src="../img/apps/recuerdax.png" alt=""><div><div class="chips"><span class="chip c-personal">Pessoal</span><span class="chip c-mayores">Seniores</span></div><h3><a href="apps/recuerdax.html">RecuerdaX</a></h3><p>Exercícios de memória e agilidade mental para adultos, sem pressas.</p></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/recuerdax.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#recuerdax"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
+      <article class="ficha" data-temas="negocios personal" data-nombre="TareaX">
+        <div class="ficha-c"><img src="../img/apps/tareax.png" alt=""><div><div class="chips"><span class="chip c-negocios">Negócios</span><span class="chip c-personal">Pessoal</span></div><h3><a href="apps/tareax.html">TareaX</a></h3><p>Controlo de horas e custo das suas tarefas.</p></div></div>
+        <div class="ficha-b"><a class="btn btn-pri" href="apps/tareax.html">Ver aplicação<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a><a class="btn btn-sec" href="manuales.html#tareax"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2.500H7A2 2 0 005 4.500v15a2 2 0 002 2h10a2 2 0 002-2v-12zM14 2.500v5h5M8.500 13h7M8.500 17h5"/></svg>Manual PDF</a></div>
+        <div class="estado">Em breve no Google Play</div>
+      </article>
     </div>
-    <div class="rejilla" id="rejilla-apps">
-      <a class="tarjeta" href="apps/clavex.html" data-temas="hogar negocios personal">
-        <img src="../img/apps/clavex.png" alt=""><h3>ClaveX</h3>
-        <p>Gestor cifrado de palavras-passe e documentos importantes.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/contactossenior.html" data-temas="personal mayores">
-        <img src="../img/apps/contactossenior.png" alt=""><h3>Contactos Senior</h3><span class="chip-voz">🎤 Ditado por voz</span>
-        <p>Agenda e telefone fáceis para seniores: fotos grandes, voz e botão de emergência.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/fichax.html" data-temas="negocios personal">
-        <img src="../img/apps/fichax.png" alt=""><h3>FichaX</h3>
-        <p>Registo de entrada e saída com localização.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/gastospersonales.html" data-temas="hogar personal finanzas">
-        <img src="../img/apps/gastospersonales.png" alt=""><h3>Gastos Personales</h3><span class="chip-voz">🎤 Ditado por voz</span>
-        <p>Controle as suas despesas, organize a sua economia e planeie o seu futuro.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/kidsabc.html" data-temas="infantiles">
-        <img src="../img/apps/kidsabc.png" alt=""><h3>Kids ABC</h3>
-        <p>Letras, sons e traçado com o dedo para crianças dos 3 aos 8 anos.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/kidsmultiplica.html" data-temas="infantiles">
-        <img src="../img/apps/kidsmultiplica.png" alt=""><h3>Kids Multiplica</h3>
-        <p>As tabuadas com desenhos, jogos e revisão, a partir dos 6 anos.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/mascotax.html" data-temas="hogar">
-        <img src="../img/apps/mascotax.png" alt=""><h3>MascotaX</h3><span class="chip-voz">🎤 Ditado por voz</span>
-        <p>Vacinas, veterinário, alimentação e avisos de saúde dos seus animais.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/midiario.html" data-temas="personal">
-        <img src="../img/apps/midiario.png" alt=""><h3>Mi Diario</h3><span class="chip-voz">🎤 Ditado por voz</span>
-        <p>O seu diário pessoal e privado: fotos, estado de espírito, ditado por voz e livro em PDF.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/motorx.html" data-temas="hogar negocios">
-        <img src="../img/apps/motorx.png" alt=""><h3>MotorX</h3><span class="chip-voz">🎤 Ditado por voz</span>
-        <p>Inspeção, seguro, manutenção, consumo e despesas de todos os seus veículos.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/multicalculadora.html" data-temas="hogar negocios personal">
-        <img src="../img/apps/multicalculadora.png" alt=""><h3>Multi-Calculadora</h3>
-        <p>Cálculos para o seu dia a dia e muito mais.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/obracalc.html" data-temas="hogar negocios">
-        <img src="../img/apps/obracalc.png" alt=""><h3>ObraCalc</h3><span class="chip-voz">🎤 Ditado por voz</span>
-        <p>Calcule os seus materiais de construção. Planeie a sua obra.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/recuerdax.html" data-temas="personal mayores">
-        <img src="../img/apps/recuerdax.png" alt=""><h3>RecuerdaX</h3>
-        <p>Exercícios de memória e agilidade mental para adultos, sem pressas.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-      <a class="tarjeta" href="apps/tareax.html" data-temas="negocios personal">
-        <img src="../img/apps/tareax.png" alt=""><h3>TareaX</h3>
-        <p>Controlo de horas e custo das suas tarefas.</p>
-        <div class="pie"><span class="ver">Ver a app →</span><span class="pdf">Manual PDF</span></div>
-      </a>
-    </div>
+    <p class="nada" id="nada" hidden>Não há nenhuma aplicação com esse nome.</p>
   </div>
 </section>
 
 <footer class="pie-web">
   <div class="cont">
     <div>
-      <img src="../img/ilustrax.png" alt="ilustraX">
+      <img src="../img/logo-oscuro.png" alt="ilustraX">
       <p>Apps Android simples, sem anúncios e com os seus dados sob o seu controlo.</p>
     </div>
     <div>
       <h4>ilustraX</h4>
-      <a href="apps.html">Apps</a>
+      <a href="apps.html">Aplicações</a>
       <a href="manuales.html">Manuais</a>
+      <a href="ayuda.html">Ajuda</a>
       <a href="contacto.html">Contacto</a>
+      <a href="index.html#sobre">Sobre a <span>ilustraX</span></a>
     </div>
     <div>
       <h4>Informação legal</h4>
@@ -154,6 +148,6 @@
   </div>
 </footer>
 
-<script src="../js/web.js"></script>
+<script src="../js/web.js?v=eec5c1d0"></script>
 </body>
 </html>
